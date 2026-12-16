@@ -1,24 +1,28 @@
-# Template for creating Stash scrapers source index
+Source index URL: [`https://snow19172dev.github.io/stash-scrapers-repo/main/index.yml`](https://snow19172dev.github.io/stash-scrapers-repo/main/index.yml)
 
-This template allows you to create a new repository with a few clicks with preconfigured GitHub action to publish your scrapers source index. 
-_This assumes you already know how to create scrapers for Stash. If you don't, first read [this](https://docs.stashapp.cc/in-app-manual/scraping/scraperdevelopment/)._
+## Installation
 
-## How to use it?
+The easiest way is to add the plugin source to Stash:
 
-1. Click **Use this template** > **Create a new repository**. 
-1. Choose a repository name and click **Create repository**.
-1. Open **Settings** and head to **Pages**.
-1. Under Build and deployment select the Source as GitHub Actions.
+1. In Stash, go to **Settings → Metadata Providers**.
+2. Under **Available Scrapers**, click **Add Source**.
+3. Enter a name (for example `snow19172dev-stash-scrapers-repo`) and the source URL:
 
-Now add your scrapers to [scrapers](/scrapers) directory and they will be automatically published to the source index.
+   ```
+   https://snow19172.github.io/snow19172-stash-plugins/main/index.yml
+   ```
 
-Source index URL: [`https://<your-username>.github.io/<repository-name>/main/index.yml`](https://<your-username>.github.io/<repository-name>/main/index.yml)
+4. Confirm, then tick **the requested scraper** in the list of available scrapers and click **Install**.
+5. Hard-reload the page (Ctrl+F5) to ensure the JavaScript is loaded.
 
-## Share your scrapers
+Updates are offered in the **Installed Scrapers** section of the same page.
 
-- [Create a new topic](https://discourse.stashapp.cc/t/-/146) for your scraper on the community forum.
-- [Add your source index to the list](https://discourse.stashapp.cc/t/-/834) on the Stash community forum.
+## Manual Installation
 
+1. Put the folder `the requested scraper name` into the scrapers directory of Stash (next to `config.yml`, typically `~/.stash/scrapers/`).
+2. In Stash, click **Reload scrapers** under *Settings → Metadata Providers*.
+3. Hard-reload the page (Ctrl+F5) to ensure that the JavaScript is loaded.
+4. 
 ## License
 
-The default license is set to [AGPL-3.0](/LICENCE). Before publishing any scrapers you can change it.
+The default license is set to [AGPL-3.0](/LICENCE).
